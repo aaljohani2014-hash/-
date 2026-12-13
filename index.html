@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة مؤشرات الأداء المطوّرة | وزارة التجارة</title>
+
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <!-- SheetJS -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <!-- PptxGenJS -->
+  <script src="https://cdn.jsdelivr.net/gh/gitbrent/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
+  <!-- Arabic Font -->
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            mc: {
+              navy: '#00344B',
+              teal: '#00524D',
+              med: '#38A089',
+              mint: '#40BCA9',
+              ocean: '#006D86',
+              sky: '#009BDA',
+              green: '#85BC56',
+              red: '#AA262E',
+              grey: '#A5A7A7',
+              gold: '#EBD882',
+              orange: '#FF8136',
+              bg: '#F3F6F6'
+            }
+          },
+          fontFamily: {
+            arabic: ['IBM Plex Sans Arabic', 'Tahoma', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --mc-navy: #00344B;
+      --mc-teal: #00524D;
+      --mc-med: #38A089;
+      --mc-mint: #40BCA9;
+      --mc-ocean: #006D86;
+      --mc-bg: #F3F6F6;
+    }
+    body {
+      font-family: 'IBM Plex Sans Arabic', Tahoma, sans-serif;
+      background-color: #F3F6F6;
+      background-image: radial-gradient(rgba(0, 82, 77, 0.045) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .mc-header {
+      background: linear-gradient(125deg, #003D3B 0%, #00524D 45%, #00344B 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .mc-header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(135deg, rgba(64, 188, 169, 0.07) 25%, transparent 25%),
+                        linear-gradient(225deg, rgba(64, 188, 169, 0.07) 25%, transparent 25%);
+      background-size: 48px 48px;
+      pointer-events: none;
+    }
+    .mc-card {
+      background: #fff;
+      border-radius: 14px;
+      border: 1px solid #DCE5E4;
+      box-shadow: 0 2px 6px rgba(0, 52, 75, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .mc-card:hover {
+      box-shadow: 0 6px 18px rgba(0, 82, 77, 0.08);
+      border-color: #BBD4D1;
+    }
+    .tab-active {
+      background: linear-gradient(135deg, #00524D 0%, #00344B 100%) !important;
+      color: #fff !important;
+      border-color: #00524D !important;
+      box-shadow: 0 2px 6px rgba(0, 82, 77, 0.25);
+    }
+    .table-sticky thead th { position: sticky; top: 0; z-index: 20; }
+    .sticky-col-right { position: sticky; right: 0; z-index: 15; }
+    input[type=number]::-webkit-inner-spin-button { opacity: 0.4; }
+    .print-only { display: none; }
+    @media print {
+      .no-print { display: none !important; }
+      .print-only { display: flex !important; }
+      body { background: #fff !important; }
+      .mc-card { box-shadow: none; border: 1px solid #CBD5E1; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col text-slate-800">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-5 z-50 hidden items-center gap-2.5 bg-mc-navy text-white px-4 py-3 rounded-xl shadow-xl border border-mc-mint text-xs font-bold transition-all duration-300">
+    <span id="toastIcon">✅</span>
+    <span id="toastMsg">تم الحفظ بنجاح</span>
+  </div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="mc-header text-white shadow-lg border-b-4 border-mc-mint no-print">
+    <div class="max-w-[1550px] mx-auto px-4 sm:px-6 py-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <!-- Official Ministry of Commerce Logo & Title -->
+        <div class="flex flex-wrap items-center gap-4 sm:gap-5 relative z-10">
+          <!-- Official Logo -->
+          <a href="https://mc.gov.sa" target="_blank" rel="noopener" title="وزارة التجارة - المملكة العربية السعودية" class="flex items-center shrink-0 py-1">
+            <img src="data:image/png;base64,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" alt="شعار وزارة التجارة" class="h-12 sm:h-14 w-auto object-contain select-none drop-shadow-sm" />
+          </a>
+
+          <!-- Institutional Divider -->
+          <div class="hidden sm:block h-12 w-[1.5px] bg-white/25 rounded-full"></div>
+
+          <!-- Title & Department -->
+          <div>
+            <div class="text-xs text-mc-mint font-semibold flex flex-wrap items-center gap-2">
+              <span>وكالة التخطيط والتطوير</span>
+              <span class="opacity-50">•</span>
+              <span>الإدارة العامة لذكاء الأعمال</span>
+            </div>
+            <h1 class="text-xl sm:text-2xl font-bold mt-0.5 tracking-tight text-white">لوحة مؤشرات الأداء والمقارنات السنوية</h1>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="exportPPTX()" class="inline-flex items-center gap-2 bg-mc-mint hover:bg-mc-med text-mc-navy font-bold px-4 py-2 rounded-lg text-xs transition shadow-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+            تصدير عرض PPTX
+          </button>
+          <button onclick="exportExcel()" class="inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 border border-white/30 font-semibold px-3.5 py-2 rounded-lg text-xs transition">
+            📊 تصدير Excel الشامل
+          </button>
+          <label class="inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 border border-white/30 font-semibold px-3.5 py-2 rounded-lg text-xs cursor-pointer transition">
+            📥 استيراد Excel
+            <input type="file" accept=".xlsx,.xls" class="hidden" onchange="importExcel(event)" />
+          </label>
+          <button onclick="exportJSON()" title="حفظ نسخة احتياطية كاملة" class="inline-flex items-center gap-1 bg-white/10 hover:bg-white/20 border border-white/20 font-medium px-3 py-2 rounded-lg text-xs transition">
+            💾 نسخة احتياطية
+          </button>
+          <label title="استعادة نسخة احتياطية" class="inline-flex items-center gap-1 bg-white/10 hover:bg-white/20 border border-white/20 font-medium px-3 py-2 rounded-lg text-xs cursor-pointer transition">
+            📂 استعادة
+            <input type="file" accept=".json" class="hidden" onchange="importJSON(event)" />
+          </label>
+          <button onclick="window.print()" class="inline-flex items-center gap-1 bg-white/10 hover:bg-white/20 border border-white/20 font-medium px-3 py-2 rounded-lg text-xs transition">
+            🖨️ طباعة
+          </button>
+        </div>
+      </div>
+
+      <!-- Meta bar -->
+      <div class="mt-3 pt-3 border-t border-white/15 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-200">
+        <div class="flex flex-wrap gap-4">
+          <span>📅 <strong>الفترة:</strong> <span id="metaPeriod">يناير – ديسمبر 2027م (مقارنة بـ 2026م)</span></span>
+          <span>🔄 <strong>آخر حفظ:</strong> <span id="metaUpdate">—</span></span>
+          <span>💾 <strong>التخزين:</strong> <span class="text-mc-mint font-semibold">حفظ تلقائي محلي (مفعّل)</span></span>
+        </div>
+        <div class="flex items-center gap-3">
+          <button onclick="resetToDemoData()" class="text-xs text-amber-300 hover:text-amber-200 underline">استعادة البيانات الافتراضية</button>
+          <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-mc-mint"></span>جودة البيانات: معتمدة</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Print Institutional Header -->
+  <div class="print-only items-center justify-between border-b-2 border-mc-teal pb-3 mb-4 px-6 pt-4">
+    <div>
+      <div class="text-xs font-bold text-mc-teal">وكالة التخطيط والتطوير • الإدارة العامة لذكاء الأعمال</div>
+      <div class="text-lg font-extrabold text-mc-navy">لوحة مؤشرات الأداء والمقارنات السنوية (2026 – 2027م)</div>
+    </div>
+    <img src="data:image/png;base64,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" alt="شعار وزارة التجارة" class="h-12 w-auto object-contain" />
+  </div>
+
+
+  <!-- ==================== MAIN ==================== -->
+  <main class="flex-1 max-w-[1550px] w-full mx-auto px-4 sm:px-6 py-5 space-y-5">
+
+    <!-- Tabs + Filters -->
+    <section class="mc-card p-4 no-print">
+      <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
+        <!-- Tabs -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="switchTab('dashboard')" id="tab-dashboard" class="tab-btn tab-active px-4 py-2 rounded-lg text-sm font-bold border border-slate-300 transition">📊 لوحة المؤشرات</button>
+          <button onclick="switchTab('matrix')" id="tab-matrix" class="tab-btn px-4 py-2 rounded-lg text-sm font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">📋 المصفوفة التفصيلية</button>
+          <button onclick="switchTab('entry')" id="tab-entry" class="tab-btn px-4 py-2 rounded-lg text-sm font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">✏️ إدخال البيانات (2027)</button>
+          <button onclick="switchTab('settings')" id="tab-settings" class="tab-btn px-4 py-2 rounded-lg text-sm font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">⚙️ إدارة الفريق والمستهدفات</button>
+        </div>
+
+        <!-- Filters -->
+        <div class="flex flex-wrap items-center gap-2.5 bg-mc-bg p-2.5 rounded-xl border border-slate-200">
+          <span class="text-xs font-bold text-mc-teal">مرشح:</span>
+
+          <select id="fPeriod" onchange="applyFilters()" class="bg-white border border-slate-300 rounded-lg px-3 py-1.5 text-xs font-bold text-mc-navy focus:outline-none focus:border-mc-teal">
+            <option value="all">كامل السنة (تراكمي)</option>
+          </select>
+
+          <select id="fType" onchange="applyFilters()" class="bg-white border border-slate-300 rounded-lg px-3 py-1.5 text-xs font-bold text-mc-navy focus:outline-none focus:border-mc-teal">
+            <option value="all">الكل (إنجاز + مشاركة)</option>
+            <option value="eng">إنجاز مباشر فقط</option>
+            <option value="shr">مشاركة داعمة فقط</option>
+          </select>
+
+          <select id="fEmp" onchange="applyFilters()" class="bg-white border border-slate-300 rounded-lg px-3 py-1.5 text-xs font-bold text-mc-navy focus:outline-none focus:border-mc-teal">
+            <option value="all">جميع الموظفين</option>
+          </select>
+
+          <button onclick="resetFilters()" class="text-xs text-mc-ocean hover:text-mc-navy font-bold underline px-1">إعادة ضبط</button>
+        </div>
+      </div>
+      <div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-mc-ocean font-medium">
+        <div>📌 النطاق النشط: <span id="filterLabel" class="font-bold text-mc-teal">كامل السنة | الكل | جميع الموظفين</span></div>
+        <div id="periodComparisonNote" class="text-slate-500">⚖️ أساس المقارنة: إجمالي عام 2026م</div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW: DASHBOARD ==================== -->
+    <div id="view-dashboard" class="space-y-5">
+
+      <!-- KPI Cards -->
+      <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <div class="mc-card overflow-hidden">
+          <div class="bg-mc-teal text-white px-4 py-2.5 flex justify-between items-center text-xs font-bold">
+            <span>إجمالي الإنجاز المباشر</span><span>🎯</span>
+          </div>
+          <div class="p-4">
+            <div class="text-3xl font-extrabold text-mc-navy" id="kpi-eng">0</div>
+            <div class="mt-2 pt-2 border-t border-slate-100 flex justify-between items-center text-xs">
+              <span class="text-slate-500"><span id="kpi-eng-base-lbl">أساس 2026:</span> <strong id="kpi-eng-base" class="text-slate-700">0</strong></span>
+              <span id="kpi-eng-badge" class="px-2 py-0.5 rounded-full font-bold bg-green-50 text-mc-teal">0%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mc-card overflow-hidden">
+          <div class="bg-mc-ocean text-white px-4 py-2.5 flex justify-between items-center text-xs font-bold">
+            <span>إجمالي المشاركات الداعمة</span><span>🤝</span>
+          </div>
+          <div class="p-4">
+            <div class="text-3xl font-extrabold text-mc-navy" id="kpi-shr">0</div>
+            <div class="mt-2 pt-2 border-t border-slate-100 flex justify-between items-center text-xs">
+              <span class="text-slate-500"><span id="kpi-shr-base-lbl">أساس 2026:</span> <strong id="kpi-shr-base" class="text-slate-700">0</strong></span>
+              <span id="kpi-shr-badge" class="px-2 py-0.5 rounded-full font-bold bg-green-50 text-mc-teal">0%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mc-card overflow-hidden">
+          <div class="bg-mc-med text-white px-4 py-2.5 flex justify-between items-center text-xs font-bold">
+            <span>إجمالي حجم العمليات</span><span>📊</span>
+          </div>
+          <div class="p-4">
+            <div class="text-3xl font-extrabold text-mc-navy" id="kpi-tot">0</div>
+            <div class="mt-2 pt-2 border-t border-slate-100 flex justify-between items-center text-xs">
+              <span class="text-slate-500"><span id="kpi-tot-base-lbl">أساس 2026:</span> <strong id="kpi-tot-base" class="text-slate-700">0</strong></span>
+              <span id="kpi-tot-badge" class="px-2 py-0.5 rounded-full font-bold bg-green-50 text-mc-teal">0%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mc-card overflow-hidden">
+          <div class="bg-mc-navy text-white px-4 py-2.5 flex justify-between items-center text-xs font-bold">
+            <span>متوسط الإنتاجية / موظف</span><span>👥</span>
+          </div>
+          <div class="p-4">
+            <div class="text-3xl font-extrabold text-mc-navy" id="kpi-avg">0</div>
+            <div class="mt-2 pt-2 border-t border-slate-100 flex justify-between items-center text-xs">
+              <span class="text-slate-500"><span id="kpi-avg-base-lbl">أساس 2026:</span> <strong id="kpi-avg-base" class="text-slate-700">0</strong></span>
+              <span id="kpi-avg-badge" class="px-2 py-0.5 rounded-full font-bold bg-green-50 text-mc-teal">0%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mc-card overflow-hidden">
+          <div class="bg-mc-teal text-white px-4 py-2.5 flex justify-between items-center text-xs font-bold">
+            <span>تحقيق المستهدف</span><span>🏆</span>
+          </div>
+          <div class="p-4">
+            <div class="flex items-baseline gap-2">
+              <span class="text-3xl font-extrabold text-mc-teal" id="kpi-target-pct">0%</span>
+              <span class="text-xs text-slate-500">من <span id="kpi-target-val">0</span></span>
+            </div>
+            <div class="w-full bg-slate-200 rounded-full h-2.5 mt-2.5">
+              <div id="kpi-target-bar" class="bg-mc-med h-2.5 rounded-full transition-all duration-500" style="width:0%"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Charts Row 1 -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="mc-card p-5 lg:col-span-8">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <h2 class="text-base font-bold text-mc-navy">مقارنة أداء الموظفين</h2>
+              <p class="text-xs text-slate-500">مرتب تنازلياً حسب إجمالي 2027 (مقارنة بالأساس المعياري)</p>
+            </div>
+            <div class="flex gap-3 text-xs">
+              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-mc-grey inline-block"></span>أساس 2026</span>
+              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-mc-teal inline-block"></span>2027</span>
+            </div>
+          </div>
+          <div class="h-[340px]"><canvas id="chartEmp"></canvas></div>
+        </div>
+
+        <div class="mc-card p-5 lg:col-span-4 flex flex-col">
+          <div>
+            <h2 class="text-base font-bold text-mc-navy">تكوين العمليات (2027)</h2>
+            <p class="text-xs text-slate-500">إنجاز مباشر مقابل مشاركة داعمة</p>
+          </div>
+          <div class="h-[220px] my-2 flex items-center justify-center"><canvas id="chartComp"></canvas></div>
+          <div class="bg-mc-bg rounded-lg p-3 space-y-2 text-xs mt-auto">
+            <div class="flex justify-between">
+              <span class="flex items-center gap-2 font-semibold text-mc-teal"><span class="w-2.5 h-2.5 rounded-full bg-mc-teal"></span>الإنجاز المباشر</span>
+              <span class="font-bold" id="comp-eng">0 (0%)</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="flex items-center gap-2 font-semibold text-mc-ocean"><span class="w-2.5 h-2.5 rounded-full bg-mc-ocean"></span>المشاركة الداعمة</span>
+              <span class="font-bold" id="comp-shr">0 (0%)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Charts Row 2 -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="mc-card p-5 lg:col-span-7">
+          <h2 class="text-base font-bold text-mc-navy mb-1">توزيع العمليات حسب نوع العمل (أعلى 10)</h2>
+          <p class="text-xs text-slate-500 mb-3">مقارنة بين العامين</p>
+          <div class="h-[340px]"><canvas id="chartTasks"></canvas></div>
+        </div>
+        <div class="mc-card p-5 lg:col-span-5">
+          <h2 class="text-base font-bold text-mc-navy mb-1">المسار الشهري 2027</h2>
+          <p class="text-xs text-slate-500 mb-3">تتبع الإنجاز والمشاركة شهرياً</p>
+          <div class="h-[340px]"><canvas id="chartMonthly"></canvas></div>
+        </div>
+      </section>
+
+      <!-- Tables -->
+      <section class="grid grid-cols-1 xl:grid-cols-2 gap-5">
+        <div class="mc-card overflow-hidden">
+          <div class="bg-mc-navy text-white px-5 py-3 flex justify-between items-center">
+            <h3 class="text-sm font-bold">جدول مقارنة أداء الموظفين</h3>
+            <span class="text-xs text-mc-mint" id="empCountLabel">0 موظف</span>
+          </div>
+          <div class="overflow-x-auto max-h-[420px] table-sticky">
+            <table class="w-full text-xs text-right">
+              <thead>
+                <tr class="bg-mc-teal text-white">
+                  <th class="py-2.5 px-3 text-center">#</th>
+                  <th class="py-2.5 px-3">الموظف</th>
+                  <th class="py-2.5 px-2 text-center">إنجاز 26</th>
+                  <th class="py-2.5 px-2 text-center">إنجاز 27</th>
+                  <th class="py-2.5 px-2 text-center">مشاركة 26</th>
+                  <th class="py-2.5 px-2 text-center">مشاركة 27</th>
+                  <th class="py-2.5 px-2 text-center">أساس 26</th>
+                  <th class="py-2.5 px-2 text-center">إجمالي 27</th>
+                  <th class="py-2.5 px-3 text-center">التطور</th>
+                </tr>
+              </thead>
+              <tbody id="tblEmp" class="divide-y divide-slate-200"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="mc-card overflow-hidden">
+          <div class="bg-mc-teal text-white px-5 py-3 flex justify-between items-center">
+            <h3 class="text-sm font-bold">جدول مقارنة أنواع الأعمال</h3>
+            <span class="text-xs text-mc-mint" id="taskCountLabel">0 بند</span>
+          </div>
+          <div class="overflow-x-auto max-h-[420px] table-sticky">
+            <table class="w-full text-xs text-right">
+              <thead>
+                <tr class="bg-mc-ocean text-white">
+                  <th class="py-2.5 px-3 text-center">#</th>
+                  <th class="py-2.5 px-3">نوع العمل</th>
+                  <th class="py-2.5 px-2 text-center">إنجاز 26</th>
+                  <th class="py-2.5 px-2 text-center">إنجاز 27</th>
+                  <th class="py-2.5 px-2 text-center">مشاركة 26</th>
+                  <th class="py-2.5 px-2 text-center">مشاركة 27</th>
+                  <th class="py-2.5 px-2 text-center">أساس 26</th>
+                  <th class="py-2.5 px-2 text-center">إجمالي 27</th>
+                  <th class="py-2.5 px-3 text-center">الفارق</th>
+                </tr>
+              </thead>
+              <tbody id="tblTasks" class="divide-y divide-slate-200"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== VIEW: MATRIX ==================== -->
+    <div id="view-matrix" class="hidden">
+      <div class="mc-card overflow-hidden">
+        <div class="bg-mc-navy text-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-bold">المصفوفة التفصيلية – الإنجاز والمشاركة</h2>
+            <p class="text-xs text-slate-300 mt-0.5">يعرض البيانات حسب نطاق الفترة المختار في المرشح العلوي</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="renderMatrix('2027')" id="btnMat27" class="px-3.5 py-1.5 rounded text-xs font-bold bg-mc-mint text-mc-navy">بيانات 2027</button>
+            <button onclick="renderMatrix('2026')" id="btnMat26" class="px-3.5 py-1.5 rounded text-xs font-bold bg-white/15 hover:bg-white/25">مرجع 2026</button>
+          </div>
+        </div>
+        <div class="overflow-x-auto max-h-[650px] table-sticky">
+          <table id="matrixTable" class="w-full text-xs text-center border-collapse"></table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== VIEW: DATA ENTRY ==================== -->
+    <div id="view-entry" class="hidden">
+      <div class="mc-card p-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+          <div>
+            <h2 class="text-base font-bold text-mc-navy">إدخال وتحديث بيانات 2027</h2>
+            <p class="text-xs text-slate-500 mt-0.5">يتم حفظ البيانات تلقائياً في متصفحك عند الضغط على زر الحفظ</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <div class="flex items-center gap-1.5 bg-mc-bg px-3 py-1.5 rounded-lg border border-slate-200">
+              <label class="text-xs font-bold text-mc-teal">الشهر:</label>
+              <select id="entryMonth" onchange="renderEntry()" class="bg-white border border-slate-300 rounded px-2.5 py-1 text-xs font-bold text-mc-navy"></select>
+            </div>
+            <div class="flex items-center gap-1.5 bg-mc-bg px-3 py-1.5 rounded-lg border border-slate-200">
+              <label class="text-xs font-bold text-mc-ocean">تصفية الموظف:</label>
+              <select id="entryEmpFilter" onchange="renderEntry()" class="bg-white border border-slate-300 rounded px-2.5 py-1 text-xs font-bold text-mc-navy">
+                <option value="all">جميع الموظفين (12)</option>
+              </select>
+            </div>
+            <button onclick="copyPrevMonth()" title="نسخ أرقام الشهر السابق لتسهيل التعديل" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold px-3 py-2 rounded-lg text-xs border border-slate-300 transition">📋 نسخ الشهر السابق</button>
+            <button onclick="saveEntry()" class="bg-mc-teal hover:bg-mc-navy text-white font-bold px-4 py-2 rounded-lg text-xs transition shadow-sm">💾 حفظ وتحديث اللوحة</button>
+          </div>
+        </div>
+        <div class="overflow-x-auto max-h-[600px] mt-4 table-sticky border border-slate-200 rounded-lg">
+          <table id="entryTable" class="w-full text-xs text-center border-collapse"></table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== VIEW: SETTINGS ==================== -->
+    <div id="view-settings" class="hidden space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <!-- Target Setting -->
+        <div class="mc-card p-5 space-y-4">
+          <h3 class="text-base font-bold text-mc-navy border-b pb-2">🎯 ضبط المستهدف السنوي</h3>
+          <div>
+            <label class="block text-xs font-bold text-slate-600 mb-1">المستهدف السنوي الإجمالي لعام 2027م:</label>
+            <input type="number" id="setTarget" min="1" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm font-bold text-mc-navy" />
+            <p class="text-[11px] text-slate-500 mt-1">عند اختيار شهر واحد في الفلتر، يُحسب المستهدف الشهري تلقائياً (المستهدف ÷ 12).</p>
+          </div>
+          <button onclick="saveSettings()" class="w-full bg-mc-teal hover:bg-mc-navy text-white font-bold py-2 rounded-lg text-xs transition">حفظ المستهدف</button>
+        </div>
+
+        <!-- Manage Employees -->
+        <div class="mc-card p-5 space-y-4">
+          <h3 class="text-base font-bold text-mc-navy border-b pb-2">👥 إدارة الموظفين</h3>
+          <div class="flex gap-2">
+            <input type="text" id="newEmpName" placeholder="اسم الموظف الجديد..." class="flex-1 border border-slate-300 rounded-lg px-3 py-2 text-xs" />
+            <button onclick="addEmployee()" class="bg-mc-ocean hover:bg-mc-navy text-white font-bold px-3 py-2 rounded-lg text-xs">+ إضافة</button>
+          </div>
+          <ul id="settingsEmpList" class="divide-y divide-slate-100 max-h-60 overflow-y-auto text-xs"></ul>
+        </div>
+
+        <!-- Manage Tasks -->
+        <div class="mc-card p-5 space-y-4">
+          <h3 class="text-base font-bold text-mc-navy border-b pb-2">📑 إدارة أنواع الأعمال</h3>
+          <div class="flex gap-2">
+            <input type="text" id="newTaskName" placeholder="اسم نوع العمل الجديد..." class="flex-1 border border-slate-300 rounded-lg px-3 py-2 text-xs" />
+            <button onclick="addTask()" class="bg-mc-ocean hover:bg-mc-navy text-white font-bold px-3 py-2 rounded-lg text-xs">+ إضافة</button>
+          </div>
+          <ul id="settingsTaskList" class="divide-y divide-slate-100 max-h-60 overflow-y-auto text-xs"></ul>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-mc-navy text-white/85 text-xs py-4 mt-6 border-t-4 border-mc-mint">
+    <div class="max-w-[1550px] mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <img src="data:image/png;base64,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" alt="وزارة التجارة" class="h-8 w-auto object-contain opacity-95" />
+        <span class="hidden md:inline text-white/30">|</span>
+        <span>وزارة التجارة – المملكة العربية السعودية | وكالة التخطيط والتطوير – الإدارة العامة لذكاء الأعمال</span>
+      </div>
+      <div class="flex items-center gap-3 font-medium text-mc-mint" dir="ltr">
+        <span>www.mc.gov.sa</span>
+        <span class="text-white/40">•</span>
+        <span>@MCgovSA</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== APP LOGIC ==================== -->
+  <script>
+    const STORAGE_KEY = 'mc_kpi_dashboard_v2_2027';
+    const MONTHS_AR = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+
+    let APP = {
+      employees: [],
+      tasks: [],
+      ref2026: { eng: [], shr: [] },
+      months2027: [],
+      target: 810,
+      lastUpdated: null
+    };
+
+    let state = {
+      tab: 'dashboard',
+      period: 'all',
+      type: 'all',
+      employee: 'all'
+    };
+
+    let charts = { emp: null, comp: null, tasks: null, monthly: null };
+
+    // =====================================================
+    // STORAGE & INITIALIZATION
+    // =====================================================
+    function showToast(msg, icon = '✅') {
+      const t = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      document.getElementById('toastIcon').textContent = icon;
+      t.classList.remove('hidden');
+      t.classList.add('flex');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        t.classList.add('hidden');
+        t.classList.remove('flex');
+      }, 3200);
+    }
+
+    function saveToStorage() {
+      APP.lastUpdated = new Date().toLocaleString('ar-SA', { dateStyle: 'medium', timeStyle: 'short' });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(APP));
+      document.getElementById('metaUpdate').textContent = APP.lastUpdated;
+    }
+
+    function loadDefaultData() {
+      APP.employees = [
+        'عامر الحصيني', 'ايمان بامنصور', 'روضة الفتني', 'ريم الجهني',
+        'حنان جيلان', 'منصور الزهراني', 'أحمد الثقفي', 'حمد السفري',
+        'اثير عبادي', 'عبدالمجيد الجهني', 'عبدالرحمن البقمي', 'تركي السفري'
+      ];
+      APP.tasks = [
+        'اعمال البحث والتحري', 'اعمال الضبط والتفتيش', 'المخاطبات', 'المحاضر المكتبية',
+        'سماع الاقوال', 'التحليل المالي', 'الدراسة والمضاهاة', 'التقرير',
+        'إحالة لوزارة الموارد البشرية', 'إحالة للبنك المركزي', 'إحالة لفروع الوزارة',
+        'دعم لفروع الوزارة', 'إحالة لجهات أخرى', 'إحالة اللجنة', 'إحالة للنيابة العامة',
+        'توقف بت', 'توقف بت بأمر النيابة', 'الأرشفة في نظام إدارة الوثائق',
+        'اعمال الجودة الداخلية', 'الافادات'
+      ];
+      APP.target = 810;
+
+      const R = APP.tasks.length, C = APP.employees.length;
+      const zeros = () => Array.from({length: R}, () => Array(C).fill(0));
+      APP.ref2026.eng = zeros();
+      APP.ref2026.shr = zeros();
+
+      const sampleEng26 = [
+        [2,5,8,12,3,6,10,1,7,4,0,0],
+        [1,3,6,9,2,5,8,0,4,2,0,0],
+        [4,8,15,22,5,12,18,2,14,6,0,0],
+        [2,6,12,10,4,5,7,1,3,2,0,0],
+        [1,4,10,5,6,3,4,0,2,1,0,0],
+        [0,8,9,11,1,7,12,0,1,0,0,0],
+        [3,5,9,12,4,4,8,1,5,3,0,0],
+        [2,2,4,5,2,2,4,1,2,3,0,0],
+        [0,0,0,0,1,0,0,0,0,0,0,0],
+        [0,0,0,1,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,1,0,0],
+        [0,1,0,0,0,0,0,0,0,0,0,0],
+        [1,0,0,0,0,0,2,0,0,2,0,0],
+        [1,1,3,4,2,1,1,1,2,1,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [1,2,3,4,2,1,3,1,2,3,0,0],
+        [1,0,0,0,0,0,0,0,0,2,0,0],
+        [1,1,3,1,0,0,0,0,1,1,0,0]
+      ];
+      const sampleShr26 = [
+        [0,1,0,0,1,0,0,0,0,0,0,0],
+        [0,1,0,0,1,0,0,0,0,0,0,0],
+        [0,0,0,1,0,0,0,1,0,2,0,0],
+        [0,1,0,8,10,0,0,0,0,1,0,0],
+        [0,0,1,5,7,0,0,0,1,0,0,0],
+        [0,0,0,8,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0],
+        [12,0,0,0,0,0,0,0,0,4,0,0],
+        [0,0,0,0,0,0,0,0,0,0,0,0]
+      ];
+
+      for (let r = 0; r < R; r++) {
+        for (let c = 0; c < C; c++) {
+          APP.ref2026.eng[r][c] = sampleEng26[r]?.[c] || 0;
+          APP.ref2026.shr[r][c] = sampleShr26[r]?.[c] || 0;
+        }
+      }
+
+      APP.months2027 = MONTHS_AR.map((name, idx) => {
+        const eng = zeros();
+        const shr = zeros();
+        if (idx === 0) {
+          for (let r = 0; r < R; r++) {
+            for (let c = 0; c < C; c++) {
+              eng[r][c] = Math.round((sampleEng26[r]?.[c] || 0) * 1.15);
+              shr[r][c] = Math.round((sampleShr26[r]?.[c] || 0) * 1.1);
+            }
+          }
+        }
+        return { name, eng, shr };
+      });
+      saveToStorage();
+    }
+
+    function initData() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        try {
+          APP = JSON.parse(saved);
+          document.getElementById('metaUpdate').textContent = APP.lastUpdated || new Date().toLocaleDateString('ar-SA');
+          return;
+        } catch (e) {
+          console.error('Error loading storage', e);
+        }
+      }
+      loadDefaultData();
+    }
+
+    function resetToDemoData() {
+      if (confirm('هل أنت متأكد من استعادة البيانات الافتراضية؟ سيتم استبدال التعديلات المحفوظة حالياً.')) {
+        loadDefaultData();
+        populateFilters();
+        refresh();
+        if (state.tab === 'entry') renderEntry();
+        if (state.tab === 'settings') renderSettings();
+        showToast('تمت استعادة البيانات الافتراضية', '🔄');
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initData();
+      populateFilters();
+      refresh();
+    });
+
+    function populateFilters() {
+      const periodSel = document.getElementById('fPeriod');
+      periodSel.innerHTML = '<option value="all">كامل السنة (تراكمي)</option>';
+      MONTHS_AR.forEach((m, i) => {
+        const opt = document.createElement('option');
+        opt.value = i;
+        opt.textContent = m + ' 2027';
+        periodSel.appendChild(opt);
+      });
+
+      const empSel = document.getElementById('fEmp');
+      const entryEmpSel = document.getElementById('entryEmpFilter');
+      empSel.innerHTML = '<option value="all">جميع الموظفين</option>';
+      entryEmpSel.innerHTML = `<option value="all">جميع الموظفين (${APP.employees.length})</option>`;
+      APP.employees.forEach((e, i) => {
+        const opt1 = document.createElement('option');
+        opt1.value = i;
+        opt1.textContent = e;
+        empSel.appendChild(opt1);
+
+        const opt2 = document.createElement('option');
+        opt2.value = i;
+        opt2.textContent = e;
+        entryEmpSel.appendChild(opt2);
+      });
+
+      const entryMonth = document.getElementById('entryMonth');
+      const currentMonthVal = entryMonth.value || '0';
+      entryMonth.innerHTML = '';
+      MONTHS_AR.forEach((m, i) => {
+        const opt = document.createElement('option');
+        opt.value = i;
+        opt.textContent = m + ' 2027';
+        entryMonth.appendChild(opt);
+      });
+      entryMonth.value = currentMonthVal;
+    }
+
+    // =====================================================
+    // NAVIGATION & FILTERS
+    // =====================================================
+    function switchTab(tab) {
+      state.tab = tab;
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('tab-active');
+        b.classList.add('bg-white', 'text-slate-700');
+      });
+      const btn = document.getElementById('tab-' + tab);
+      btn.classList.add('tab-active');
+      btn.classList.remove('bg-white', 'text-slate-700');
+
+      document.getElementById('view-dashboard').classList.toggle('hidden', tab !== 'dashboard');
+      document.getElementById('view-matrix').classList.toggle('hidden', tab !== 'matrix');
+      document.getElementById('view-entry').classList.toggle('hidden', tab !== 'entry');
+      document.getElementById('view-settings').classList.toggle('hidden', tab !== 'settings');
+
+      if (tab === 'matrix') renderMatrix('2027');
+      if (tab === 'entry') renderEntry();
+      if (tab === 'settings') renderSettings();
+    }
+
+    function applyFilters() {
+      state.period = document.getElementById('fPeriod').value;
+      state.type = document.getElementById('fType').value;
+      state.employee = document.getElementById('fEmp').value;
+
+      const pText = document.getElementById('fPeriod').selectedOptions[0].text;
+      const tText = document.getElementById('fType').selectedOptions[0].text;
+      const eText = document.getElementById('fEmp').selectedOptions[0].text;
+      document.getElementById('filterLabel').textContent = `${pText} | ${tText} | ${eText}`;
+
+      const isMonthly = state.period !== 'all';
+      document.getElementById('periodComparisonNote').textContent = isMonthly
+        ? '⚖️ أساس المقارنة: المتوسط الشهري لعام 2026م (الإجمالي ÷ 12) لعدالة القياس'
+        : '⚖️ أساس المقارنة: إجمالي عام 2026م كاملاً';
+
+      refresh();
+      if (state.tab === 'matrix') renderMatrix('2027');
+    }
+
+    function resetFilters() {
+      document.getElementById('fPeriod').value = 'all';
+      document.getElementById('fType').value = 'all';
+      document.getElementById('fEmp').value = 'all';
+      applyFilters();
+    }
+
+    // =====================================================
+    // COMPUTE METRICS (With Fair Monthly Scaling)
+    // =====================================================
+    function getAgg2027() {
+      const R = APP.tasks.length, C = APP.employees.length;
+      const eng = Array.from({length: R}, () => Array(C).fill(0));
+      const shr = Array.from({length: R}, () => Array(C).fill(0));
+
+      const months = state.period === 'all'
+        ? APP.months2027
+        : [APP.months2027[parseInt(state.period)]];
+
+      months.forEach(m => {
+        for (let r = 0; r < R; r++)
+          for (let c = 0; c < C; c++) {
+            eng[r][c] += Number(m.eng[r]?.[c] || 0);
+            shr[r][c] += Number(m.shr[r]?.[c] || 0);
+          }
+      });
+      return { eng, shr };
+    }
+
+    function compute() {
+      const agg = getAgg2027();
+      const ref = APP.ref2026;
+      const isMonthly = state.period !== 'all';
+      const scaleFactor = isMonthly ? (1 / 12) : 1;
+
+      const empIdx = state.employee === 'all'
+        ? APP.employees.map((_, i) => i)
+        : [parseInt(state.employee)];
+
+      const empSummary = APP.employees.map((name, c) => {
+        let rawE26 = 0, rawS26 = 0, e27 = 0, s27 = 0;
+        for (let r = 0; r < APP.tasks.length; r++) {
+          rawE26 += Number(ref.eng[r]?.[c] || 0);
+          rawS26 += Number(ref.shr[r]?.[c] || 0);
+          e27 += Number(agg.eng[r]?.[c] || 0);
+          s27 += Number(agg.shr[r]?.[c] || 0);
+        }
+        let e26 = +(rawE26 * scaleFactor).toFixed(1);
+        let s26 = +(rawS26 * scaleFactor).toFixed(1);
+
+        if (state.type === 'eng') { s26 = 0; s27 = 0; }
+        if (state.type === 'shr') { e26 = 0; e27 = 0; }
+        return {
+          idx: c, name,
+          e26, s26, t26: +(e26 + s26).toFixed(1),
+          e27, s27, t27: e27 + s27
+        };
+      });
+
+      let totEng26 = 0, totShr26 = 0, totEng27 = 0, totShr27 = 0;
+      empIdx.forEach(c => {
+        totEng26 += empSummary[c].e26;
+        totShr26 += empSummary[c].s26;
+        totEng27 += empSummary[c].e27;
+        totShr27 += empSummary[c].s27;
+      });
+      totEng26 = +totEng26.toFixed(1);
+      totShr26 = +totShr26.toFixed(1);
+
+      const taskSummary = APP.tasks.map((name, r) => {
+        let rawE26 = 0, rawS26 = 0, e27 = 0, s27 = 0;
+        empIdx.forEach(c => {
+          rawE26 += Number(ref.eng[r]?.[c] || 0);
+          rawS26 += Number(ref.shr[r]?.[c] || 0);
+          e27 += Number(agg.eng[r]?.[c] || 0);
+          s27 += Number(agg.shr[r]?.[c] || 0);
+        });
+        let e26 = +(rawE26 * scaleFactor).toFixed(1);
+        let s26 = +(rawS26 * scaleFactor).toFixed(1);
+        if (state.type === 'eng') { s26 = 0; s27 = 0; }
+        if (state.type === 'shr') { e26 = 0; e27 = 0; }
+        return {
+          idx: r, name,
+          e26, s26, t26: +(e26 + s26).toFixed(1),
+          e27, s27, t27: e27 + s27
+        };
+      });
+
+      const monthlyTrend = APP.months2027.map(m => {
+        let e = 0, s = 0;
+        for (let r = 0; r < APP.tasks.length; r++)
+          empIdx.forEach(c => {
+            if (state.type !== 'shr') e += Number(m.eng[r]?.[c] || 0);
+            if (state.type !== 'eng') s += Number(m.shr[r]?.[c] || 0);
+          });
+        return { name: m.name, eng: e, shr: s, tot: e + s };
+      });
+
+      // Adjust target proportionally if filtered by employee or month
+      const empRatio = empIdx.length / (APP.employees.length || 1);
+      const effectiveTarget = +((APP.target || 810) * scaleFactor * empRatio).toFixed(1);
+
+      return {
+        isMonthly,
+        totEng26, totShr26, totAll26: +(totEng26 + totShr26).toFixed(1),
+        totEng27, totShr27, totAll27: totEng27 + totShr27,
+        empCount: empIdx.length,
+        effectiveTarget,
+        empSummary, taskSummary, monthlyTrend, agg
+      };
+    }
+
+    // =====================================================
+    // RENDER DASHBOARD
+    // =====================================================
+    function badge(curr, base, el) {
+      if (base === 0) {
+        el.textContent = curr > 0 ? '+100%' : '0%';
+        el.className = 'px-2 py-0.5 rounded-full font-bold bg-green-50 text-mc-teal';
+        return;
+      }
+      const pct = ((curr - base) / base) * 100;
+      el.textContent = (pct >= 0 ? '+' : '') + pct.toFixed(1) + '%';
+      el.className = pct >= 0
+        ? 'px-2 py-0.5 rounded-full font-bold bg-green-50 text-mc-teal'
+        : 'px-2 py-0.5 rounded-full font-bold bg-red-50 text-mc-red';
+    }
+
+    function refresh() {
+      const m = compute();
+      const baseLbl = m.isMonthly ? 'متوسط شهري 26:' : 'أساس 2026:';
+      ['eng', 'shr', 'tot', 'avg'].forEach(k => {
+        document.getElementById(`kpi-${k}-base-lbl`).textContent = baseLbl;
+      });
+
+      document.getElementById('kpi-eng').textContent = m.totEng27.toLocaleString();
+      document.getElementById('kpi-eng-base').textContent = m.totEng26.toLocaleString();
+      badge(m.totEng27, m.totEng26, document.getElementById('kpi-eng-badge'));
+
+      document.getElementById('kpi-shr').textContent = m.totShr27.toLocaleString();
+      document.getElementById('kpi-shr-base').textContent = m.totShr26.toLocaleString();
+      badge(m.totShr27, m.totShr26, document.getElementById('kpi-shr-badge'));
+
+      document.getElementById('kpi-tot').textContent = m.totAll27.toLocaleString();
+      document.getElementById('kpi-tot-base').textContent = m.totAll26.toLocaleString();
+      badge(m.totAll27, m.totAll26, document.getElementById('kpi-tot-badge'));
+
+      const avg27 = m.empCount ? m.totAll27 / m.empCount : 0;
+      const avg26 = m.empCount ? m.totAll26 / m.empCount : 0;
+      document.getElementById('kpi-avg').textContent = avg27.toFixed(1);
+      document.getElementById('kpi-avg-base').textContent = avg26.toFixed(1);
+      badge(avg27, avg26, document.getElementById('kpi-avg-badge'));
+
+      const target = m.effectiveTarget || 1;
+      const targetPct = (m.totAll27 / target) * 100;
+      document.getElementById('kpi-target-val').textContent = target.toLocaleString();
+      document.getElementById('kpi-target-pct').textContent = targetPct.toFixed(1) + '%';
+      document.getElementById('kpi-target-bar').style.width = Math.min(targetPct, 100) + '%';
+
+      const tot = m.totAll27 || 1;
+      document.getElementById('comp-eng').textContent = `${m.totEng27} (${((m.totEng27/tot)*100).toFixed(1)}%)`;
+      document.getElementById('comp-shr').textContent = `${m.totShr27} (${((m.totShr27/tot)*100).toFixed(1)}%)`;
+
+      document.getElementById('empCountLabel').textContent = APP.employees.length + ' موظف';
+      document.getElementById('taskCountLabel').textContent = APP.tasks.length + ' بند';
+
+      renderCharts(m);
+      renderTables(m);
+    }
+
+    function renderCharts(m) {
+      Chart.defaults.font.family = "'IBM Plex Sans Arabic', Tahoma, sans-serif";
+
+      const sorted = [...m.empSummary].sort((a, b) => b.t27 - a.t27 || b.t26 - a.t26);
+      if (charts.emp) charts.emp.destroy();
+      charts.emp = new Chart(document.getElementById('chartEmp'), {
+        type: 'bar',
+        data: {
+          labels: sorted.map(e => e.name),
+          datasets: [
+            { label: m.isMonthly ? 'متوسط 2026' : '2026', data: sorted.map(e => e.t26), backgroundColor: '#A5A7A7', borderRadius: 4 },
+            { label: '2027', data: sorted.map(e => e.t27), backgroundColor: '#00524D', borderRadius: 4 }
+          ]
+        },
+        options: {
+          indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: { x: { beginAtZero: true, grid: { color: '#EEF2F6' } }, y: { grid: { display: false } } }
+        }
+      });
+
+      if (charts.comp) charts.comp.destroy();
+      charts.comp = new Chart(document.getElementById('chartComp'), {
+        type: 'doughnut',
+        data: {
+          labels: ['الإنجاز المباشر', 'المشاركة الداعمة'],
+          datasets: [{ data: [m.totEng27 || 0.01, m.totShr27 || 0], backgroundColor: ['#00524D', '#006D86'], borderWidth: 2, borderColor: '#fff' }]
+        },
+        options: { responsive: true, maintainAspectRatio: false, cutout: '65%', plugins: { legend: { display: false } } }
+      });
+
+      const top = [...m.taskSummary].sort((a, b) => b.t27 - a.t27 || b.t26 - a.t26).slice(0, 10);
+      if (charts.tasks) charts.tasks.destroy();
+      charts.tasks = new Chart(document.getElementById('chartTasks'), {
+        type: 'bar',
+        data: {
+          labels: top.map(t => t.name.length > 28 ? t.name.slice(0, 28) + '…' : t.name),
+          datasets: [
+            { label: m.isMonthly ? 'متوسط 2026' : '2026', data: top.map(t => t.t26), backgroundColor: '#006D86', borderRadius: 4 },
+            { label: '2027', data: top.map(t => t.t27), backgroundColor: '#38A089', borderRadius: 4 }
+          ]
+        },
+        options: {
+          indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { position: 'top', align: 'end' } },
+          scales: { x: { beginAtZero: true, grid: { color: '#EEF2F6' } }, y: { grid: { display: false } } }
+        }
+      });
+
+      if (charts.monthly) charts.monthly.destroy();
+      charts.monthly = new Chart(document.getElementById('chartMonthly'), {
+        type: 'line',
+        data: {
+          labels: m.monthlyTrend.map(x => x.name),
+          datasets: [
+            { label: 'الإنجاز المباشر', data: m.monthlyTrend.map(x => x.eng), borderColor: '#00524D', backgroundColor: 'rgba(0,82,77,0.1)', fill: true, tension: 0.3, pointRadius: 4 },
+            { label: 'المشاركة الداعمة', data: m.monthlyTrend.map(x => x.shr), borderColor: '#006D86', backgroundColor: 'rgba(0,109,134,0.06)', fill: false, tension: 0.3, pointRadius: 4 }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { position: 'top', align: 'end' } },
+          scales: { y: { beginAtZero: true, grid: { color: '#EEF2F6' } }, x: { grid: { display: false } } }
+        }
+      });
+    }
+
+    function renderTables(m) {
+      const empBody = document.getElementById('tblEmp');
+      empBody.innerHTML = m.empSummary.map((e, i) => {
+        const diff = +(e.t27 - e.t26).toFixed(1);
+        const pct = e.t26 > 0 ? ((diff / e.t26) * 100).toFixed(1) + '%' : (e.t27 > 0 ? '+100%' : '0%');
+        const cls = diff >= 0 ? 'text-mc-teal bg-green-50' : 'text-mc-red bg-red-50';
+        return `<tr class="${i % 2 ? 'bg-slate-50' : 'bg-white'} hover:bg-emerald-50/40">
+          <td class="py-2 px-3 text-center text-slate-500 font-semibold">${i + 1}</td>
+          <td class="py-2 px-3 font-bold text-mc-navy">${e.name}</td>
+          <td class="py-2 px-2 text-center">${e.e26}</td>
+          <td class="py-2 px-2 text-center font-bold text-mc-teal">${e.e27}</td>
+          <td class="py-2 px-2 text-center">${e.s26}</td>
+          <td class="py-2 px-2 text-center font-bold text-mc-ocean">${e.s27}</td>
+          <td class="py-2 px-2 text-center font-semibold">${e.t26}</td>
+          <td class="py-2 px-2 text-center font-extrabold text-mc-navy">${e.t27}</td>
+          <td class="py-2 px-3 text-center"><span class="px-2 py-0.5 rounded font-bold ${cls}">${pct}</span></td>
+        </tr>`;
+      }).join('');
+
+      const taskBody = document.getElementById('tblTasks');
+      taskBody.innerHTML = m.taskSummary.map((t, i) => {
+        const diff = +(t.t27 - t.t26).toFixed(1);
+        const cls = diff >= 0 ? 'text-mc-teal bg-green-50' : 'text-mc-red bg-red-50';
+        return `<tr class="${i % 2 ? 'bg-slate-50' : 'bg-white'} hover:bg-emerald-50/40">
+          <td class="py-2 px-3 text-center text-slate-500 font-semibold">${i + 1}</td>
+          <td class="py-2 px-3 font-bold text-mc-navy">${t.name}</td>
+          <td class="py-2 px-2 text-center">${t.e26}</td>
+          <td class="py-2 px-2 text-center font-bold text-mc-teal">${t.e27}</td>
+          <td class="py-2 px-2 text-center">${t.s26}</td>
+          <td class="py-2 px-2 text-center font-bold text-mc-ocean">${t.s27}</td>
+          <td class="py-2 px-2 text-center font-semibold">${t.t26}</td>
+          <td class="py-2 px-2 text-center font-extrabold text-mc-navy">${t.t27}</td>
+          <td class="py-2 px-3 text-center"><span class="px-2 py-0.5 rounded font-bold ${cls}">${diff > 0 ? '+' : ''}${diff}</span></td>
+        </tr>`;
+      }).join('');
+    }
+
+    // =====================================================
+    // MATRIX VIEW
+    // =====================================================
+    function renderMatrix(year) {
+      document.getElementById('btnMat27').className = year === '2027'
+        ? 'px-3.5 py-1.5 rounded text-xs font-bold bg-mc-mint text-mc-navy'
+        : 'px-3.5 py-1.5 rounded text-xs font-bold bg-white/15 hover:bg-white/25';
+      document.getElementById('btnMat26').className = year === '2026'
+        ? 'px-3.5 py-1.5 rounded text-xs font-bold bg-mc-mint text-mc-navy'
+        : 'px-3.5 py-1.5 rounded text-xs font-bold bg-white/15 hover:bg-white/25';
+
+      const mat = year === '2027' ? getAgg2027() : APP.ref2026;
+      const tbl = document.getElementById('matrixTable');
+
+      let html = `<thead>
+        <tr class="bg-mc-navy text-white">
+          <th rowspan="2" class="py-2.5 px-3 text-right min-w-[220px] border border-slate-600 sticky-col-right bg-mc-navy">نوع العمل</th>
+          ${APP.employees.map(e => `<th colspan="2" class="py-2 px-1 border border-slate-600">${e}</th>`).join('')}
+          <th colspan="3" class="py-2 px-2 bg-mc-teal border border-slate-600">الإجمالي</th>
+        </tr>
+        <tr class="text-white">
+          ${APP.employees.map(() => `
+            <th class="py-1.5 px-1 bg-mc-med border border-slate-500">إنجاز</th>
+            <th class="py-1.5 px-1 bg-mc-ocean border border-slate-500">مشاركة</th>
+          `).join('')}
+          <th class="py-1.5 px-2 bg-mc-med border border-slate-500">إنجاز</th>
+          <th class="py-1.5 px-2 bg-mc-ocean border border-slate-500">مشاركة</th>
+          <th class="py-1.5 px-2 bg-mc-navy border border-slate-500">الكلي</th>
+        </tr>
+      </thead><tbody>`;
+
+      const colE = Array(APP.employees.length).fill(0);
+      const colS = Array(APP.employees.length).fill(0);
+
+      APP.tasks.forEach((task, r) => {
+        let re = 0, rs = 0;
+        const rowBg = r % 2 ? 'bg-slate-50' : 'bg-white';
+        html += `<tr class="${rowBg}">
+          <td class="py-2 px-3 text-right font-bold text-mc-navy border border-slate-200 sticky-col-right ${rowBg}">${task}</td>`;
+        for (let c = 0; c < APP.employees.length; c++) {
+          const e = Number(mat.eng[r]?.[c] || 0);
+          const s = Number(mat.shr[r]?.[c] || 0);
+          re += e; rs += s; colE[c] += e; colS[c] += s;
+          html += `<td class="py-2 px-1 border border-slate-200">${e}</td><td class="py-2 px-1 border border-slate-200">${s}</td>`;
+        }
+        html += `<td class="py-2 px-2 font-bold bg-emerald-50 border border-slate-200">${re}</td>
+                 <td class="py-2 px-2 font-bold bg-emerald-50 border border-slate-200">${rs}</td>
+                 <td class="py-2 px-2 font-extrabold text-mc-navy bg-emerald-100 border border-slate-200">${re + rs}</td></tr>`;
+      });
+
+      const gE = colE.reduce((a, b) => a + b, 0);
+      const gS = colS.reduce((a, b) => a + b, 0);
+      html += `<tr class="bg-emerald-100 font-extrabold text-mc-navy">
+        <td class="py-2.5 px-3 text-right border border-slate-300 sticky-col-right bg-emerald-100">Σ الإجمالي</td>
+        ${colE.map((ce, c) => `<td class="py-2.5 px-1 border border-slate-300">${ce}</td><td class="py-2.5 px-1 border border-slate-300">${colS[c]}</td>`).join('')}
+        <td class="py-2.5 px-2 border border-slate-300">${gE}</td>
+        <td class="py-2.5 px-2 border border-slate-300">${gS}</td>
+        <td class="py-2.5 px-2 bg-mc-teal text-white border border-slate-300">${gE + gS}</td>
+      </tr></tbody>`;
+
+      tbl.innerHTML = html;
+    }
+
+    // =====================================================
+    // DATA ENTRY (With Sticky Column & Employee Filter)
+    // =====================================================
+    function renderEntry() {
+      const idx = parseInt(document.getElementById('entryMonth').value);
+      const empFilter = document.getElementById('entryEmpFilter').value;
+      const m = APP.months2027[idx];
+      const tbl = document.getElementById('entryTable');
+
+      const visibleEmps = empFilter === 'all'
+        ? APP.employees.map((name, c) => ({ name, c }))
+        : [{ name: APP.employees[parseInt(empFilter)], c: parseInt(empFilter) }];
+
+      let html = `<thead>
+        <tr class="bg-mc-navy text-white">
+          <th rowspan="2" class="py-2.5 px-3 text-right min-w-[220px] border border-slate-600 sticky-col-right bg-mc-navy">نوع العمل</th>
+          ${visibleEmps.map(e => `<th colspan="2" class="py-2 px-2 border border-slate-600 min-w-[110px]">${e.name}</th>`).join('')}
+        </tr>
+        <tr class="text-white">
+          ${visibleEmps.map(() => `
+            <th class="py-1.5 px-1 bg-mc-med border border-slate-500">إنجاز</th>
+            <th class="py-1.5 px-1 bg-mc-ocean border border-slate-500">مشاركة</th>
+          `).join('')}
+        </tr>
+      </thead><tbody>`;
+
+      APP.tasks.forEach((task, r) => {
+        const rowBg = r % 2 ? 'bg-slate-50' : 'bg-white';
+        html += `<tr class="${rowBg}">
+          <td class="py-2 px-3 text-right font-bold text-mc-navy border border-slate-200 sticky-col-right ${rowBg}">${task}</td>`;
+        visibleEmps.forEach(({ c }) => {
+          html += `
+            <td class="p-1.5 border border-slate-200">
+              <input type="number" min="0" data-r="${r}" data-c="${c}" data-k="eng" value="${m.eng[r]?.[c] || 0}"
+                class="w-12 text-center border border-slate-300 rounded py-1 focus:border-mc-teal focus:ring-1 focus:ring-mc-teal focus:outline-none text-xs font-semibold" />
+            </td>
+            <td class="p-1.5 border border-slate-200">
+              <input type="number" min="0" data-r="${r}" data-c="${c}" data-k="shr" value="${m.shr[r]?.[c] || 0}"
+                class="w-12 text-center border border-slate-300 rounded py-1 focus:border-mc-ocean focus:ring-1 focus:ring-mc-ocean focus:outline-none text-xs font-semibold" />
+            </td>`;
+        });
+        html += `</tr>`;
+      });
+      html += `</tbody>`;
+      tbl.innerHTML = html;
+    }
+
+    function copyPrevMonth() {
+      const idx = parseInt(document.getElementById('entryMonth').value);
+      if (idx === 0) {
+        showToast('يناير هو الشهر الأول في السنة', '⚠️');
+        return;
+      }
+      const prev = APP.months2027[idx - 1];
+      const curr = APP.months2027[idx];
+      for (let r = 0; r < APP.tasks.length; r++) {
+        for (let c = 0; c < APP.employees.length; c++) {
+          curr.eng[r][c] = prev.eng[r][c];
+          curr.shr[r][c] = prev.shr[r][c];
+        }
+      }
+      renderEntry();
+      showToast(`تم نسخ بيانات ${MONTHS_AR[idx - 1]} إلى ${MONTHS_AR[idx]}`, '📋');
+    }
+
+    function saveEntry() {
+      const idx = parseInt(document.getElementById('entryMonth').value);
+      document.querySelectorAll('#entryTable input[type=number]').forEach(inp => {
+        const r = +inp.dataset.r, c = +inp.dataset.c, k = inp.dataset.k;
+        APP.months2027[idx][k][r][c] = Math.max(0, parseInt(inp.value) || 0);
+      });
+      saveToStorage();
+      refresh();
+      showToast('تم حفظ التعديلات وتحديث اللوحة تلقائياً');
+    }
+
+    // =====================================================
+    // SETTINGS (Manage Employees, Tasks, Target)
+    // =====================================================
+    function renderSettings() {
+      document.getElementById('setTarget').value = APP.target;
+
+      const empUl = document.getElementById('settingsEmpList');
+      empUl.innerHTML = APP.employees.map((e, i) => `
+        <li class="py-2 flex items-center justify-between">
+          <span class="font-semibold text-mc-navy">${i + 1}. ${e}</span>
+          <button onclick="removeEmployee(${i})" class="text-mc-red hover:underline text-[11px] font-bold">حذف</button>
+        </li>
+      `).join('');
+
+      const taskUl = document.getElementById('settingsTaskList');
+      taskUl.innerHTML = APP.tasks.map((t, i) => `
+        <li class="py-2 flex items-center justify-between">
+          <span class="font-semibold text-mc-navy">${i + 1}. ${t}</span>
+          <button onclick="removeTask(${i})" class="text-mc-red hover:underline text-[11px] font-bold">حذف</button>
+        </li>
+      `).join('');
+    }
+
+    function saveSettings() {
+      const val = parseInt(document.getElementById('setTarget').value);
+      if (val > 0) {
+        APP.target = val;
+        saveToStorage();
+        refresh();
+        showToast('تم تحديث المستهدف السنوي بنجاح');
+      }
+    }
+
+    function addEmployee() {
+      const inp = document.getElementById('newEmpName');
+      const name = inp.value.trim();
+      if (!name) return;
+      APP.employees.push(name);
+      APP.ref2026.eng.forEach(row => row.push(0));
+      APP.ref2026.shr.forEach(row => row.push(0));
+      APP.months2027.forEach(m => {
+        m.eng.forEach(row => row.push(0));
+        m.shr.forEach(row => row.push(0));
+      });
+      inp.value = '';
+      saveToStorage();
+      populateFilters();
+      renderSettings();
+      refresh();
+      showToast(`تمت إضافة الموظف: ${name}`);
+    }
+
+    function removeEmployee(idx) {
+      if (APP.employees.length <= 1) return;
+      if (!confirm(`حذف الموظف "${APP.employees[idx]}" وجميع بياناته؟`)) return;
+      APP.employees.splice(idx, 1);
+      APP.ref2026.eng.forEach(row => row.splice(idx, 1));
+      APP.ref2026.shr.forEach(row => row.splice(idx, 1));
+      APP.months2027.forEach(m => {
+        m.eng.forEach(row => row.splice(idx, 1));
+        m.shr.forEach(row => row.splice(idx, 1));
+      });
+      saveToStorage();
+      populateFilters();
+      renderSettings();
+      refresh();
+      showToast('تم حذف الموظف', '🗑️');
+    }
+
+    function addTask() {
+      const inp = document.getElementById('newTaskName');
+      const name = inp.value.trim();
+      if (!name) return;
+      const C = APP.employees.length;
+      APP.tasks.push(name);
+      APP.ref2026.eng.push(Array(C).fill(0));
+      APP.ref2026.shr.push(Array(C).fill(0));
+      APP.months2027.forEach(m => {
+        m.eng.push(Array(C).fill(0));
+        m.shr.push(Array(C).fill(0));
+      });
+      inp.value = '';
+      saveToStorage();
+      renderSettings();
+      refresh();
+      showToast(`تمت إضافة نوع العمل: ${name}`);
+    }
+
+    function removeTask(idx) {
+      if (APP.tasks.length <= 1) return;
+      if (!confirm(`حذف بند "${APP.tasks[idx]}"؟`)) return;
+      APP.tasks.splice(idx, 1);
+      APP.ref2026.eng.splice(idx, 1);
+      APP.ref2026.shr.splice(idx, 1);
+      APP.months2027.forEach(m => {
+        m.eng.splice(idx, 1);
+        m.shr.splice(idx, 1);
+      });
+      saveToStorage();
+      renderSettings();
+      refresh();
+      showToast('تم حذف نوع العمل', '🗑️');
+    }
+
+    // =====================================================
+    // IMPORT / EXPORT (Excel, JSON, PPTX)
+    // =====================================================
+    function exportJSON() {
+      const blob = new Blob([JSON.stringify(APP, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `نسخة_احتياطية_مؤشرات_الأداء_${new Date().toISOString().slice(0,10)}.json`;
+      a.click();
+      showToast('تم تحميل النسخة الاحتياطية (JSON)', '💾');
+    }
+
+    function importJSON(ev) {
+      const file = ev.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (parsed.employees && parsed.tasks && parsed.months2027) {
+            APP = parsed;
+            saveToStorage();
+            populateFilters();
+            refresh();
+            showToast('تمت استعادة النسخة الاحتياطية بنجاح');
+          } else {
+            showToast('صيغة الملف غير متوافقة', '❌');
+          }
+        } catch {
+          showToast('خطأ في قراءة ملف النسخة الاحتياطية', '❌');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function exportExcel() {
+      const m = compute();
+      const wb = XLSX.utils.book_new();
+
+      // Sheet 1: Employees Comparison
+      const empRows = [
+        ['اسم الموظف', 'إنجاز 2026', 'إنجاز 2027', 'مشاركة 2026', 'مشاركة 2027', 'أساس 2026', 'إجمالي 2027', 'الفارق'],
+        ...m.empSummary.map(e => [e.name, e.e26, e.e27, e.s26, e.s27, e.t26, e.t27, +(e.t27 - e.t26).toFixed(1)])
+      ];
+      XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(empRows), 'مقارنة الموظفين');
+
+      // Sheet 2: Tasks Comparison
+      const taskRows = [
+        ['نوع العمل', 'إنجاز 2026', 'إنجاز 2027', 'مشاركة 2026', 'مشاركة 2027', 'أساس 2026', 'إجمالي 2027', 'الفارق'],
+        ...m.taskSummary.map(t => [t.name, t.e26, t.e27, t.s26, t.s27, t.t26, t.t27, +(t.t27 - t.t26).toFixed(1)])
+      ];
+      XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(taskRows), 'أنواع الأعمال');
+
+      // Sheet 3: Monthly Trend
+      const monthRows = [
+        ['الشهر', 'الإنجاز المباشر 2027', 'المشاركة الداعمة 2027', 'الإجمالي الشهري'],
+        ...m.monthlyTrend.map(x => [x.name, x.eng, x.shr, x.tot])
+      ];
+      XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(monthRows), 'المسار الشهري 2027');
+
+      // Sheet 4: Detailed Matrix (Re-importable template)
+      const agg27 = getAgg2027();
+      const matHeader = ['نوع العمل'];
+      APP.employees.forEach(emp => {
+        matHeader.push(`${emp} - إنجاز`);
+        matHeader.push(`${emp} - مشاركة`);
+      });
+      const matRows = [matHeader];
+      APP.tasks.forEach((task, r) => {
+        const row = [task];
+        APP.employees.forEach((_, c) => {
+          row.push(agg27.eng[r]?.[c] || 0);
+          row.push(agg27.shr[r]?.[c] || 0);
+        });
+        matRows.push(row);
+      });
+      XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(matRows), 'المصفوفة_التفصيلية');
+
+      XLSX.writeFile(wb, `تقرير_الأداء_الشامل_وزارة_التجارة_${new Date().toISOString().slice(0,10)}.xlsx`);
+      showToast('تم تصدير ملف Excel الشامل (4 أوراق عمل)');
+    }
+
+    function importExcel(ev) {
+      const file = ev.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        try {
+          const wb = XLSX.read(new Uint8Array(e.target.result), { type: 'array' });
+          const sheetName = wb.SheetNames.includes('المصفوفة_التفصيلية') ? 'المصفوفة_التفصيلية' : wb.SheetNames[0];
+          const rows = XLSX.utils.sheet_to_json(wb.Sheets[sheetName], { header: 1 });
+
+          if (rows.length < 2) {
+            showToast('الملف فارغ أو غير صالح', '❌');
+            return;
+          }
+
+          const targetMonthIdx = state.period === 'all' ? 0 : parseInt(state.period);
+          const monthObj = APP.months2027[targetMonthIdx];
+
+          let updatedCount = 0;
+          for (let i = 1; i < rows.length; i++) {
+            const row = rows[i];
+            const taskName = String(row[0] || '').trim();
+            const r = APP.tasks.indexOf(taskName);
+            if (r !== -1) {
+              for (let c = 0; c < APP.employees.length; c++) {
+                const engVal = Number(row[1 + c * 2]);
+                const shrVal = Number(row[2 + c * 2]);
+                if (!isNaN(engVal)) monthObj.eng[r][c] = engVal;
+                if (!isNaN(shrVal)) monthObj.shr[r][c] = shrVal;
+              }
+              updatedCount++;
+            }
+          }
+
+          if (updatedCount > 0) {
+            saveToStorage();
+            refresh();
+            showToast(`تم استيراد ${updatedCount} بند إلى شهر ${MONTHS_AR[targetMonthIdx]} بنجاح`);
+          } else {
+            showToast('لم يتم العثور على أسماء مهام مطابقة. استخدم قالب "المصفوفة_التفصيلية" المُصدّر.', '⚠️');
+          }
+        } catch (err) {
+          showToast('حدث خطأ أثناء قراءة ملف Excel', '❌');
+        }
+      };
+      reader.readAsArrayBuffer(file);
+    }
+
+    async function exportPPTX() {
+      const m = compute();
+      const pptx = new PptxGenJS();
+      pptx.layout = 'LAYOUT_WIDE';
+      pptx.rtlMode = true;
+
+      const C = { navy: '00344B', teal: '00524D', med: '38A089', mint: '40BCA9', ocean: '006D86', grey: 'A5A7A7', bg: 'F3F6F6', white: 'FFFFFF' };
+      const LOGO_WHITE = "data:image/png;base64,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";
+      const LOGO_TEAL = "data:image/png;base64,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";
+
+      const font = 'Arial';
+
+      // Slide 1: Cover
+      const s1 = pptx.addSlide();
+      s1.background = { color: C.navy };
+      s1.addImage({ data: LOGO_WHITE, x: 5.35, y: 0.75, w: 2.6, h: 0.88 });
+      s1.addText('تقرير قياس الأداء والمقارنات السنوية', {
+        x: 1, y: 2.3, w: 11.3, h: 1, fontSize: 32, bold: true, color: C.mint, align: 'center', fontFace: font
+      });
+      s1.addText(`النطاق: ${document.getElementById('filterLabel').textContent}`, {
+        x: 1, y: 3.4, w: 11.3, h: 0.6, fontSize: 16, color: C.white, align: 'center', fontFace: font
+      });
+      s1.addText('وكالة التخطيط والتطوير  |  الإدارة العامة لذكاء الأعمال', {
+        x: 1, y: 5.5, w: 11.3, h: 0.4, fontSize: 14, color: C.mint, align: 'center', fontFace: font
+      });
+
+      // Slide 2: Executive KPIs
+      const s2 = pptx.addSlide();
+      s2.background = { color: C.white };
+      s2.addImage({ data: LOGO_TEAL, x: 0.5, y: 0.25, w: 1.75, h: 0.59 });
+      s2.addText('الملخص التنفيذي – مؤشرات الأداء الرئيسية', {
+        x: 2.5, y: 0.3, w: 10.3, h: 0.5, fontSize: 22, bold: true, color: C.navy, align: 'right', fontFace: font
+      });
+
+      const kpis = [
+        { label: 'الإنجاز المباشر', v27: m.totEng27, v26: m.totEng26, color: C.teal },
+        { label: 'المشاركات الداعمة', v27: m.totShr27, v26: m.totShr26, color: C.ocean },
+        { label: 'إجمالي العمليات', v27: m.totAll27, v26: m.totAll26, color: C.med },
+        { label: 'متوسط / موظف', v27: +(m.totAll27 / m.empCount).toFixed(1), v26: +(m.totAll26 / m.empCount).toFixed(1), color: C.navy }
+      ];
+      kpis.forEach((k, i) => {
+        const x = 0.5 + i * 3.2;
+        s2.addShape(pptx.ShapeType.rect, { x, y: 1.3, w: 3, h: 4.2, fill: { color: C.bg } });
+        s2.addShape(pptx.ShapeType.rect, { x, y: 1.3, w: 3, h: 0.7, fill: { color: k.color } });
+        s2.addText(k.label, { x, y: 1.3, w: 3, h: 0.7, fontSize: 13, bold: true, color: C.white, align: 'center', valign: 'middle', fontFace: font });
+        s2.addText(String(k.v27), { x, y: 2.4, w: 3, h: 1, fontSize: 32, bold: true, color: C.navy, align: 'center', fontFace: font });
+        s2.addText('أساس 2026: ' + k.v26, { x, y: 3.7, w: 3, h: 0.4, fontSize: 12, color: '475569', align: 'center', fontFace: font });
+      });
+
+      // Slide 3: Charts Snapshot
+      const s3 = pptx.addSlide();
+      s3.background = { color: C.white };
+      s3.addImage({ data: LOGO_TEAL, x: 0.5, y: 0.25, w: 1.75, h: 0.59 });
+      s3.addText('التحليل البياني لأداء الموظفين وتكوين العمليات', {
+        x: 2.5, y: 0.3, w: 10.3, h: 0.5, fontSize: 20, bold: true, color: C.navy, align: 'right', fontFace: font
+      });
+      try {
+        const imgEmp = document.getElementById('chartEmp').toDataURL('image/png');
+        const imgComp = document.getElementById('chartComp').toDataURL('image/png');
+        s3.addImage({ data: imgEmp, x: 4.5, y: 1.1, w: 8.3, h: 5.5 });
+        s3.addImage({ data: imgComp, x: 0.5, y: 1.5, w: 3.8, h: 4.2 });
+      } catch (e) {}
+
+      // Slide 4: Employees Table
+      const s4 = pptx.addSlide();
+      s4.background = { color: C.white };
+      s4.addImage({ data: LOGO_TEAL, x: 0.5, y: 0.25, w: 1.75, h: 0.59 });
+      s4.addText('جدول مقارنة أداء الموظفين', {
+        x: 2.5, y: 0.3, w: 10.3, h: 0.5, fontSize: 20, bold: true, color: C.navy, align: 'right', fontFace: font
+      });
+      const tableRows = [
+        [
+          { text: 'التطور', options: { bold: true, color: C.white, fill: C.teal } },
+          { text: 'إجمالي 27', options: { bold: true, color: C.white, fill: C.teal } },
+          { text: 'أساس 26', options: { bold: true, color: C.white, fill: C.teal } },
+          { text: 'مشاركة 27', options: { bold: true, color: C.white, fill: C.teal } },
+          { text: 'إنجاز 27', options: { bold: true, color: C.white, fill: C.teal } },
+          { text: 'اسم الموظف', options: { bold: true, color: C.white, fill: C.navy } }
+        ],
+        ...m.empSummary.map(e => {
+          const diff = e.t27 - e.t26;
+          const pct = e.t26 > 0 ? ((diff / e.t26) * 100).toFixed(1) + '%' : (e.t27 > 0 ? '+100%' : '0%');
+          return [pct, String(e.t27), String(e.t26), String(e.s27), String(e.e27), e.name];
+        })
+      ];
+      s4.addTable(tableRows, {
+        x: 0.5, y: 1.0, w: 12.3, fontSize: 11, fontFace: font, align: 'center',
+        border: { pt: 0.5, color: 'CBD5E1' }
+      });
+
+      // Slide 5: Closing
+      const s5 = pptx.addSlide();
+      s5.background = { color: C.navy };
+      s5.addImage({ data: LOGO_WHITE, x: 5.35, y: 1.4, w: 2.6, h: 0.88 });
+      s5.addText('شكراً لكم', {
+        x: 1, y: 3, w: 11.3, h: 1, fontSize: 40, bold: true, color: C.white, align: 'center', fontFace: font
+      });
+
+      await pptx.writeFile({ fileName: `تقرير_الأداء_وزارة_التجارة_${new Date().toISOString().slice(0,10)}.pptx` });
+      showToast('تم استخراج العرض التقديمي (5 شرائح) بنجاح');
+    }
+  </script>
+</body>
+</html>
